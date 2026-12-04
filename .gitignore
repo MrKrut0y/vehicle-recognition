@@ -30,3 +30,5 @@ videos/
 m/
 requirements/
 Reports/
+tmp/
+.idea/
